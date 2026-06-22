@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho: Campo e Cidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Espaço Rural e Espaço Urbano</h1>
+        <p>Entenda as diferenças, conexões e a importância do Campo e da Cidade.</p>
+        <div class="controls">
+            <button onclick="filtrarConteudo('todos')">Mostrar Ambos</button>
+            <button onclick="filtrarConteudo('campo')">Focar no Campo</button>
+            <button onclick="filtrarConteudo('cidade')">Focar na Cidade</button>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section id="campo" class="card">
+            <img src="campo.jpeg" alt="Trator trabalhando no campo" class="card-img">
+            <div class="card-content">
+                <h2>O Campo (Espaço Rural)</h2>
+                <p>O campo é caracterizado por apresentar uma menor densidade demográfica e pela predominância de áreas verdes e elementos naturais. É o cenário principal das atividades do <strong>setor primário</strong> da economia.</p>
+                <ul>
+                    <li><strong>Principais Atividades:</strong> Agricultura, pecuária, extrativismo e agroindústria.</li>
+                    <li><strong>Estilo de Vida:</strong> Geralmente mais ligado aos ritmos da natureza, com menor poluição sonora e visual.</li>
+                    <li><strong>Importância:</strong> Produção de alimentos que abastecem as mesas de todo o país e fornecimento de matéria-prima para as indústrias urbanas.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="cidade" class="card">
+            <img src="cidade.jpeg" alt="Vista aérea de uma grande cidade" class="card-img">
+            <div class="card-content">
+                <h2>A Cidade (Espaço Urbano)</h2>
+                <p>A cidade concentra uma grande quantidade de pessoas, construções e infraestruturas conectadas. É o polo central das atividades dos <strong>setores secundário e terciário</strong>.</p>
+                <ul>
+                    <li><strong>Principais Atividades:</strong> Comércio, prestação de serviços, polos industriais e centros tecnológicos.</li>
+                    <li><strong>Estilo de Vida:</strong> Dinâmico e acelerado, com amplo acesso a transporte, lazer, hospitais e redes de ensino.</li>
+                    <li><strong>Importância:</strong> Centralização financeira, desenvolvimento tecnológico, transformação cultural e processamento de produtos vindos do campo.</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Trabalho Escolar &copy; 2026 - Conexão Campo e Cidade</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

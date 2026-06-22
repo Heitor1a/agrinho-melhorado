@@ -1,0 +1,148 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    text-align: center;
+    padding: 2.5rem 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: 1.5rem;
+}
+
+/* Botões Interativos */
+.controls button {
+    background-color: white;
+    color: #1e3c72;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    margin: 0.3rem;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.controls button:hover {
+    background-color: #2a5298;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Container de Conteúdo */
+.container {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+/* Cards (Campo e Cidade) */
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, opacity 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card-img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 2rem;
+}
+
+.card-content h2 {
+    color: #1e3c72;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #f4f6f9;
+    padding-bottom: 0.5rem;
+}
+
+.card-content p {
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+}
+
+.card-content ul {
+    list-style-type: none;
+}
+
+.card-content li {
+    margin-bottom: 0.8rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.card-content li::before {
+    content: "•";
+    color: #2a5298;
+    font-weight: bold;
+    font-size: 1.3rem;
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #222;
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-top: 3rem;
+}
+
+/* Responsividade para telas maiores (computador) */
+@media (min-width: 768px) {
+    .card {
+        flex-direction: row;
+    }
+    .card-img {
+        width: 45%;
+        max-height: none;
+    }
+    .card-content {
+        width: 55%;
+    }
+    /* Inverte a ordem da imagem do segundo card para um visual alternado */
+    #cidade {
+        flex-direction: row-reverse;
+    }
+}
